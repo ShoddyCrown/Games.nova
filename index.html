@@ -1,46 +1,64 @@
+
 <!DOCTYPE html>
 <html lang="sv">
-<huvud>
+<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=enhetsbredd, initial-skal=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Games Nova</title>
-<stil>
-kropp
-bakgrund: #10101c;
-färg: vit;
-typsnittsfamilj: Arial;
-text-justera: centrera;
-marginal: 0;
+
+<style>
+body {
+    background: #080d2b;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
 }
-sidhuvud { utfyllnad: 50px; }
-h1 { fontstorlek: 55px; färg: #8855ff; }
+
+header {
+    padding: 50px;
+}
+
+h1 {
+    font-size: 55px;
+    color: #8855ff;
+}
+
 .spel {
-bakgrund: #252540;
-utfyllnad: 30px;
-marginal: 30px auto;
-bredd: 300px;
-kantradie: 15px;
+    background: #252540;
+    padding: 30px;
+    margin: 30px auto;
+    width: 300px;
+    border-radius: 15px;
 }
-knappen {
-bakgrund: #8855ff;
-färg: vit;
-gräns: ingen;
-utfyllnad: 15px 35px;
-kantradius: 10px;
-markör: pekare;
+
+button {
+    background: #8855ff;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    cursor: pointer;
 }
-</stil>
-</huvud>
-<kropp>
-<rubrik>
-<h1>SPEL NOVA</h1>
+</style>
+</head>
+
+<body>
+<header>
+<h1>GAMES NOVA</h1>
 <p>Spela fantastiska spel gratis!</p>
-</rubrik>
+</header>
+
 <div class="spel">
 <h2>Vårt första spel</h2>
 <p>Gjord med Python</p>
 <button onclick="window.location.href='game/index.html'">
-<button onclick="window.location.href='game/index.html'"> 
+SPELA NU
+</button>
 </div>
+
 </body>
 </html>
+
+
+
