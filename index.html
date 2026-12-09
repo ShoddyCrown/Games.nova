@@ -24,10 +24,18 @@ h1 {
     color: #8855ff;
 }
 
+.spel-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
 .spel {
     background: #252540;
     padding: 30px;
-    margin: 30px auto;
+    margin: 30px 0;
     width: 300px;
     border-radius: 15px;
 }
@@ -49,16 +57,27 @@ button {
 <p>Spela fantastiska spel gratis!</p>
 </header>
 
-<div class="spel">
-<h2>Vårt första spel</h2>
-<p>Gjord med Python</p>
-<button onclick="window.location.href='game/index.html'">
-SPELA NU
-</button>
+<div class="spel-container">
+
+    <div class="spel">
+        <h2>Vårt första spel</h2>
+        <p>Gjord med Python</p>
+        <button onclick="window.location.href='game/index.html'">
+            SPELA NU
+        </button>
+    </div>
+
+    <div class="spel">
+        <h2>Ball Run</h2>
+        <p>Gjord med Python</p>
+        <button onclick="window.location.href='ballrun/index.html'">
+            SPELA NU
+        </button>
+    </div>
+
 </div>
 
 </body>
 </html>
-
 
 
